@@ -1,6 +1,3 @@
-Welcome to the Raspberry Pi Leds Animations wiki!
-
-Let`s get started with Q&A!
 
 **Q: How to open this Files?**
 A: Open Terminal, enter "cd Downloads/" and enter and enter name of file you want to open. Remember to write "./" at the beginning.
